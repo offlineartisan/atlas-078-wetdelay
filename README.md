@@ -1,10 +1,16 @@
 # atlas-078-wetdelay
 
-80s rack-style 24 kHz / 12-bit stereo delay
+**Twelve bit rack** · Recreate a 12-bit stereo delay rack.
+
+![Atlas 078 Twelve bit rack CLAP editor with Clock, Skew, Regen and Blend controls](docs/screenshot.png)
+
+[More in Delay and echo](https://github.com/offlineartisan/gedk-atlas#delay-and-echo) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [yonie/WetDelay](https://github.com/yonie/WetDelay) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 80s rack-style 24 kHz / 12-bit stereo delay
 
 ## Download (Linux & macOS CLAP)
 
